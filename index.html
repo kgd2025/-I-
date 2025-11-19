@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Обо мне</h1>
+        <img src="фото1.jpg">
+    </header>
+
+    <main>
+        <section class="about">
+            <p>Привет! Меня зовут Константин, я начинающий веб-разработчик. Недавно начал изучать HTML и уже создал свой первый сайт.</p>
+        </section>
+
+        <section class="education">
+            <h2>Мое образование:</h2>
+            <ul>
+                <li><strong>Год:</strong> 2004</li>
+                <li><strong>Учебное заведение:</strong> ХГТУ</li>
+                <li><strong>Специальность:</strong> Инженер ПГС</li>
+            </ul>
+        </section>
+
+        <section class="skills">
+            <h2>Мои навыки</h2>
+            <ul>
+                <li>HTML</li>
+                <li>Работа с Git</li>
+            </ul>
+        </section>
+
+        <section class="contact-form">
+            <h2>Форма обратной связи</h2>
+            <form action="#" method="post">
+                <label for="name">Имя:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="subject">Тема сообщения:</label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <label for="subscribe">
+                    <input type="checkbox" id="subscribe" name="subscribe">
+                    Хочу получать новости о новых проектах
+                </label>
+
+                <button type="submit">Отправить форму</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Мой личный сайт. Все права защищены.</p>
+        <p>Сайт разработан на Bootstrap и HTML5 | <a href="https://github.com/yourusername">GitHub репозиторий</a></p>
+    </footer>
+</body>
+</html>
